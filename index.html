@@ -5,22 +5,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
     <title>balls rain</title>
-    <style>
-        #canvas-id {
-            width: 200px;
-            height: 200px;
-            border: 1px solid black;
-        }
-    </style>
+
+    <link rel="stylesheet" href="./assets/css/global.css" />
 </head>
 <body>
-    <canvas id="canvas-id"></canvas>
-    <script>
-        let canvas = document.getElementById("canvas-id");
-        let ctx = canvas.getContext("2d");
+    <canvas id="canvas-id" width="300px" height="300px"></canvas>
 
-        ctx.fillStyle = "rgb(255,0,0)";
-        ctx.fillRect(10, 10, 100, 100);
-    </script>
+    <script src="./src/game.js"></script>
 </body>
 </html>
